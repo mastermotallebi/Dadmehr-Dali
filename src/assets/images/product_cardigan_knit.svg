@@ -1,0 +1,45 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgCardigan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf6f9"/>
+      <stop offset="100%" stop-color="#f8e8f0"/>
+    </linearGradient>
+    <linearGradient id="knitBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7cadb"/>
+      <stop offset="100%" stop-color="#eda9c3"/>
+    </linearGradient>
+    <linearGradient id="knitSleeve" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5c0d4"/>
+      <stop offset="100%" stop-color="#e79bb8"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#9e476e" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bgCardigan)"/>
+  <g filter="url(#softShadow)">
+    <!-- Left Sleeve -->
+    <path d="M132 102 L72 182 L94 282 L134 274 L132 168 Z" fill="url(#knitSleeve)" stroke="#df86a9" stroke-width="2"/>
+    <!-- Right Sleeve -->
+    <path d="M268 102 L328 182 L306 282 L266 274 L268 168 Z" fill="url(#knitSleeve)" stroke="#df86a9" stroke-width="2"/>
+    <!-- Main Body -->
+    <path d="M132 96 C158 106 242 106 268 96 L278 296 C278 304 271 310 262 310 L138 310 C129 310 122 304 122 296 Z" fill="url(#knitBody)" stroke="#df86a9" stroke-width="2"/>
+    <!-- Ribbed Hem & Cuffs -->
+    <rect x="122" y="286" width="156" height="24" rx="6" fill="#e594b3"/>
+    <rect x="92" y="266" width="42" height="16" rx="5" transform="rotate(-11 92 266)" fill="#e594b3"/>
+    <rect x="266" y="258" width="42" height="16" rx="5" transform="rotate(11 266 258)" fill="#e594b3"/>
+    <!-- V-Neck Opening & Placket -->
+    <path d="M168 97 L200 170 L232 97" fill="#fdf6f9" stroke="#df86a9" stroke-width="2.5"/>
+    <line x1="200" y1="170" x2="200" y2="310" stroke="#d95591" stroke-width="2.5" opacity="0.65"/>
+    <!-- Cable Knit Lines -->
+    <path d="M154 122 C148 150 160 180 154 210 C148 240 160 262 154 282" fill="none" stroke="#fbe3ec" stroke-width="4" stroke-linecap="round"/>
+    <path d="M246 122 C252 150 240 180 246 210 C252 240 240 262 246 282" fill="none" stroke="#fbe3ec" stroke-width="4" stroke-linecap="round"/>
+    <!-- Pearl Buttons -->
+    <circle cx="200" cy="190" r="6" fill="#fffaf7" stroke="#d8b4c4" stroke-width="1.5"/>
+    <circle cx="200" cy="222" r="6" fill="#fffaf7" stroke="#d8b4c4" stroke-width="1.5"/>
+    <circle cx="200" cy="254" r="6" fill="#fffaf7" stroke="#d8b4c4" stroke-width="1.5"/>
+    <circle cx="200" cy="286" r="6" fill="#fffaf7" stroke="#d8b4c4" stroke-width="1.5"/>
+    <!-- Embroidered Mini Heart -->
+    <path d="M236 146 C236 140 227 140 227 147 C227 154 236 160 236 160 C236 160 245 154 245 147 C245 140 236 140 236 146 Z" fill="#d95591"/>
+  </g>
+</svg>

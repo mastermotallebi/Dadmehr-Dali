@@ -1,0 +1,38 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lampBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2e1f33"/>
+      <stop offset="100%" stop-color="#452b4a"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#ffe8b5" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#f7b2d4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#452b4a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cloudBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fffdf9"/>
+      <stop offset="100%" stop-color="#ffeef5"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#lampBg)"/>
+  <!-- Ambient Glow -->
+  <circle cx="200" cy="200" r="155" fill="url(#lampGlow)"/>
+  <!-- Tiny Decorative Stars -->
+  <circle cx="96" cy="96" r="3" fill="#ffe6b3" opacity="0.85"/>
+  <circle cx="308" cy="108" r="2.5" fill="#ffd2e8" opacity="0.8"/>
+  <circle cx="322" cy="212" r="2" fill="#ffe6b3" opacity="0.7"/>
+  <circle cx="82" cy="222" r="2.5" fill="#ffd2e8" opacity="0.75"/>
+  <!-- Wooden Desk Base -->
+  <rect x="134" y="294" width="132" height="22" rx="11" fill="#e7c6b1"/>
+  <rect x="134" y="294" width="132" height="8" rx="4" fill="#f3dac9"/>
+  <!-- Cute Cloud Lamp Body -->
+  <path d="M126 286 C94 286 78 260 88 232 C94 214 114 204 130 206 C134 166 172 140 212 148 C240 154 258 176 262 198 C286 196 312 214 314 242 C316 268 296 286 270 286 Z" fill="url(#cloudBody)" stroke="#f6d8e6" stroke-width="3"/>
+  <!-- Cute Sleepy Eyes & Blush -->
+  <path d="M168 232 Q176 240 184 232" fill="none" stroke="#6d4862" stroke-width="3" stroke-linecap="round"/>
+  <path d="M216 232 Q224 240 232 232" fill="none" stroke="#6d4862" stroke-width="3" stroke-linecap="round"/>
+  <path d="M194 244 Q200 250 206 244" fill="none" stroke="#6d4862" stroke-width="2.5" stroke-linecap="round"/>
+  <ellipse cx="156" cy="244" rx="10" ry="6" fill="#f6a6c9" opacity="0.75"/>
+  <ellipse cx="244" cy="244" rx="10" ry="6" fill="#f6a6c9" opacity="0.75"/>
+  <!-- Little Crown / Bow Accent -->
+  <path d="M196 154 C190 144 178 148 184 158 L196 158 L208 158 C214 148 202 144 196 154 Z" fill="#e4689c"/>
+</svg>

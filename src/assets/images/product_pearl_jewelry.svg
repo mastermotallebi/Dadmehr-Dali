@@ -1,0 +1,48 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="jewelBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf7fa"/>
+      <stop offset="100%" stop-color="#f6e7ef"/>
+    </linearGradient>
+    <radialGradient id="pearlGrad" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#f6eff4"/>
+      <stop offset="100%" stop-color="#decad6"/>
+    </radialGradient>
+    <linearGradient id="roseGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6c7b6"/>
+      <stop offset="50%" stop-color="#e59b8c"/>
+      <stop offset="100%" stop-color="#c97a6b"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#904868" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#jewelBg)"/>
+  <!-- Jewelry Display Card -->
+  <rect x="82" y="54" width="236" height="292" rx="22" fill="#ffffff" stroke="#eedee6" stroke-width="2" filter="url(#cardShadow)"/>
+  <!-- Subtle Gold Border Inset -->
+  <rect x="96" y="68" width="208" height="264" rx="16" fill="none" stroke="#f3d6e3" stroke-width="1.5"/>
+  <!-- Upper Chain & Pearl Necklace -->
+  <path d="M126 108 C140 202 260 202 274 108" fill="none" stroke="url(#roseGold)" stroke-width="2.5"/>
+  <!-- Pearls along necklace -->
+  <circle cx="152" cy="148" r="6" fill="url(#pearlGrad)"/>
+  <circle cx="166" cy="164" r="6.5" fill="url(#pearlGrad)"/>
+  <circle cx="182" cy="175" r="7" fill="url(#pearlGrad)"/>
+  <circle cx="200" cy="180" r="8" fill="url(#pearlGrad)"/>
+  <circle cx="218" cy="175" r="7" fill="url(#pearlGrad)"/>
+  <circle cx="234" cy="164" r="6.5" fill="url(#pearlGrad)"/>
+  <circle cx="248" cy="148" r="6" fill="url(#pearlGrad)"/>
+  <!-- Rose Gold Heart Pendant -->
+  <path d="M200 198 C200 189 186 189 186 200 C186 211 200 222 200 222 C200 222 214 211 214 200 C214 189 200 189 200 198 Z" fill="#e4689c" stroke="url(#roseGold)" stroke-width="2"/>
+  <!-- Matching Pearl Bracelet -->
+  <ellipse cx="200" cy="276" rx="52" ry="26" fill="none" stroke="url(#roseGold)" stroke-width="2"/>
+  <circle cx="152" cy="276" r="6" fill="url(#pearlGrad)"/>
+  <circle cx="165" cy="292" r="6.5" fill="url(#pearlGrad)"/>
+  <circle cx="182" cy="300" r="7" fill="url(#pearlGrad)"/>
+  <circle cx="200" cy="303" r="7.5" fill="url(#pearlGrad)"/>
+  <circle cx="218" cy="300" r="7" fill="url(#pearlGrad)"/>
+  <circle cx="235" cy="292" r="6.5" fill="url(#pearlGrad)"/>
+  <circle cx="248" cy="276" r="6" fill="url(#pearlGrad)"/>
+  <circle cx="200" cy="250" r="5" fill="#d95591"/>
+</svg>
